@@ -2,7 +2,7 @@
 
 A human-robot interaction study built around a SoftBank Pepper robot, testing whether people go along with a robot's requests when those requests are unreasonable — and whether a robot that visibly malfunctions loses that influence.
 
-Human-robot interaction course project at Carnegie Mellon, spring 2023.
+Course project for 16-467 (Human-Robot Interaction) at Carnegie Mellon, spring 2023.
 
 ## The premise
 
